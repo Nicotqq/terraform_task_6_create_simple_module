@@ -4,9 +4,8 @@ Module that creates an Azure Resource Group and a Storage Account.
 
 ## Usage
 
-    module "rg_storage" {
+    module "resource_group_storage" {
       source  = "./modules/simple-module"
-      version = "1.0.0"
 
       resource_group_name  = "rg-demo"
       storage_account_name = "nicotqqstorage12345"
