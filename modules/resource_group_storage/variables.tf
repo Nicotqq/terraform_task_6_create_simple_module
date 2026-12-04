@@ -1,10 +1,10 @@
 variable "resource_group_name" {
-  default     = "example_groupe_name"
+  default     = "examplegroupname"
   description = "The name of the resource group"
 }
 
 variable "storage_account_name" {
-  default     = "example_storage_account"
+  default     = "examplestorageaccountname"
   description = "The name of the storage account"
 }
 
